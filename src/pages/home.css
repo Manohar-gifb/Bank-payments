@@ -1,0 +1,108 @@
+.home{
+font-family:Arial;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px;
+background:#f8f9fb;
+}
+
+.hero-left{
+max-width:500px;
+}
+
+.hero-left h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero-left p{
+margin-bottom:25px;
+line-height:1.6;
+}
+
+.hero-left button{
+padding:12px 30px;
+border:none;
+background:#ff5a3c;
+color:white;
+border-radius:25px;
+cursor:pointer;
+}
+
+.hero-right img{
+width:420px;
+}
+
+/* SERVICES */
+
+.services{
+padding:60px;
+text-align:center;
+background:white;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.service-card{
+background:#f4f7fc;
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:all 0.3s ease;
+}
+
+.service-card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.service-icon{
+font-size:40px;
+color:#ff5a3c;
+margin-bottom:15px;
+}
+
+/* BENEFITS */
+
+.benefits{
+padding:60px;
+background:#f8f9fb;
+text-align:center;
+}
+
+.benefit-grid{
+display:flex;
+justify-content:center;
+gap:25px;
+margin-top:40px;
+}
+
+.benefit-grid div{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+max-width:250px;
+}
+.footer{
+background:#1e1e2f;
+color:white;
+text-align:center;
+padding:40px;
+margin-top:60px;
+}
+
+.footer h3{
+margin-bottom:10px;
+}

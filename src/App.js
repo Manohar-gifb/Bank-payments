@@ -1,25 +1,38 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+import Home from "./pages/Home";
+import Navbar from "./components/Navbar";
+import Dashboard from "./pages/Dashboard";
+import CreateAccount from "./pages/CreateAccount";
+import Deposit from "./pages/Deposit";
+import Withdraw from "./pages/Withdraw";
+import Transfer from "./pages/Transfer";
+import Transactions from "./pages/Transactions";
+
+function App(){
+
+return(
+
+<BrowserRouter>
+
+<Navbar/>
+
+<Routes>
+
+<Route path="/" element={<Home/>}/>
+<Route path="/dashboard" element={<Dashboard/>}/>
+<Route path="/create" element={<CreateAccount/>}/>
+<Route path="/deposit" element={<Deposit/>}/>
+<Route path="/withdraw" element={<Withdraw/>}/>
+<Route path="/transfer" element={<Transfer/>}/>
+<Route path="/transactions" element={<Transactions/>}/>
+</Routes>
+
+</BrowserRouter>
+
+);
+
 }
 
 export default App;

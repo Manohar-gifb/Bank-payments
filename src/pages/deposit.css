@@ -1,0 +1,47 @@
+.deposit-page{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:rgb(242, 211, 195);
+}
+
+.deposit-card{
+background:white;
+padding: 30px;
+border-radius:10px;
+width:650px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.deposit-card h1{
+color:white;
+background:#ff5a3c;
+padding:10px;
+border-radius:6px;
+margin-bottom:20px;
+}
+
+.deposit-card input{
+width:100%;
+padding:10px;
+margin-bottom:15px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.deposit-card button{
+width:150px;
+padding:8px;
+border:none;
+background:#ff5a3c;
+color:white;
+font-size:16px;
+border-radius:4px;
+cursor:pointer;
+}
+
+.deposit-card button:hover{
+background:#e64a2e;
+}

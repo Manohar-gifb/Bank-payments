@@ -1,0 +1,47 @@
+.transfer-page{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:rgb(242, 211, 195);
+}
+
+.transfer-card{
+background:white;
+padding:40px;
+border-radius:10px;
+width:350px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.transfer-card h1{
+color:white;
+background:#ff5a3c;
+padding:10px;
+border-radius:6px;
+margin-bottom:20px;
+}
+
+.transfer-card input{
+width:100%;
+padding:10px;
+margin-bottom:15px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.transfer-card button{
+width:100%;
+padding:10px;
+border:none;
+background:#ff5a3c;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.transfer-card button:hover{
+background:#e64a2e;
+}
